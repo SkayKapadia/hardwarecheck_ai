@@ -37,7 +37,7 @@
     "vram": 24,
     "hourlyPrice": 0.44,
     "liquidity": "typical",
-    "asOf": "2026-11"
+    "asOf": "2026-12"
   },
   {
     "provider": "Vast.ai",
@@ -45,15 +45,15 @@
     "vram": 24,
     "hourlyPrice": 0.19,
     "liquidity": "typical",
-    "asOf": "2026-11"
+    "asOf": "2026-12"
   },
   {
     "provider": "Vast.ai",
     "gpuId": "a100-80gb",
     "vram": 80,
-    "hourlyPrice": 1.05,
+    "hourlyPrice": 1.07,
     "liquidity": "typical",
-    "asOf": "2026-11"
+    "asOf": "2026-12"
   },
   {
     "provider": "Lambda Labs",
@@ -75,8 +75,8 @@
     "provider": "Vast.ai",
     "gpuId": "h100-80gb",
     "vram": 80,
-    "hourlyPrice": 2.27,
+    "hourlyPrice": 2.34,
     "liquidity": "variable",
-    "asOf": "2026-11"
+    "asOf": "2026-12"
   }
 ]
