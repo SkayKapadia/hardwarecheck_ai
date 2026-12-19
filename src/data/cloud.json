@@ -51,7 +51,7 @@
     "provider": "Vast.ai",
     "gpuId": "a100-80gb",
     "vram": 80,
-    "hourlyPrice": 1.07,
+    "hourlyPrice": 1,
     "liquidity": "typical",
     "asOf": "2026-12"
   },
@@ -75,8 +75,8 @@
     "provider": "Vast.ai",
     "gpuId": "h100-80gb",
     "vram": 80,
-    "hourlyPrice": 2.34,
-    "liquidity": "variable",
+    "hourlyPrice": 2.3,
+    "liquidity": "typical",
     "asOf": "2026-12"
   }
 ]
