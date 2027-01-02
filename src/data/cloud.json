@@ -35,9 +35,9 @@
     "provider": "Vast.ai",
     "gpuId": "rtx4090",
     "vram": 24,
-    "hourlyPrice": 0.44,
+    "hourlyPrice": 0.43,
     "liquidity": "typical",
-    "asOf": "2026-12"
+    "asOf": "2027-01"
   },
   {
     "provider": "Vast.ai",
@@ -45,15 +45,15 @@
     "vram": 24,
     "hourlyPrice": 0.19,
     "liquidity": "typical",
-    "asOf": "2026-12"
+    "asOf": "2027-01"
   },
   {
     "provider": "Vast.ai",
     "gpuId": "a100-80gb",
     "vram": 80,
-    "hourlyPrice": 1.07,
+    "hourlyPrice": 0.97,
     "liquidity": "typical",
-    "asOf": "2026-12"
+    "asOf": "2027-01"
   },
   {
     "provider": "Lambda Labs",
@@ -75,8 +75,8 @@
     "provider": "Vast.ai",
     "gpuId": "h100-80gb",
     "vram": 80,
-    "hourlyPrice": 2.34,
-    "liquidity": "variable",
-    "asOf": "2026-12"
+    "hourlyPrice": 2.33,
+    "liquidity": "typical",
+    "asOf": "2027-01"
   }
 ]
